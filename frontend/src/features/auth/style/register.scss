@@ -1,0 +1,43 @@
+.register-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh;
+    
+    .form-container{
+    display: flex;
+    flex-direction: column;
+    min-width: 40vw;
+    gap: 1.5rem;
+    padding: 2rem;
+    border-radius: .5rem;
+    border: 3px solid rgba(239, 107, 25, 0.892);
+    h1{
+        text-align: center;
+        font-size: 3rem;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        .form-group{
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+            input{
+                border: none;
+                padding-inline:.75rem ;
+                padding-block: .5rem ;
+                border-radius: .5rem;
+                outline: none;
+            }
+        }
+        a{
+            color: rgb(59, 14, 241);
+            text-decoration: none;
+        }
+    }
+    }
+}
